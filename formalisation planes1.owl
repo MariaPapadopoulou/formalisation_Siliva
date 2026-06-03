@@ -1,0 +1,890 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#"
+     xml:base="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/depiction -->
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/depiction"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#madeBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#madeBy">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HAND_TOOL"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#COMPANY"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#preservedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#preservedIn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HAND_TOOL"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#MUSEUM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#producedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#producedIn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HAND_TOOL"/>
+        <rdfs:range rdf:resource="http://purl.org/dc/terms/LOCATION"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#dateOfManufacture -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#dateOfManufacture"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasHeight -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasHeight">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleLenght -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleLenght">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleWidth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleWidth">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/LOCATION -->
+
+    <owl:Class rdf:about="http://purl.org/dc/terms/LOCATION"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BENCH_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BENCH_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#GENERAL-PURPOSE_PLANE"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSmoothingAndReducingSurfaces"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <skos:definition xml:lang="en">A general-purpose plane designed for two-handed use to gradually reduce wood surfaces to finished dimension</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BENCH_RABBET_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BENCH_RABBET_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE"/>
+        <skos:definition xml:lang="en">A bench rabbet plane is a specialized plane with a sole length between 350 mm and 387 mm, featuring a blade that extends across the entire width of the sole and used for cutting large rabbets.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BLADE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BLADE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BLOCK_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BLOCK_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#GENERAL-PURPOSE_PLANE"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSkimmingEndGrains"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#DEPHT_ADJUSTMENT_SCREW"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER_CAP"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#THROATH_ADJUSTMENT_LEVER"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BULLNOSE_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BULLNOSE_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE"/>
+        <skos:definition xml:lang="en">A bullnose plane is a shoulder plane characterized by a short snub-nose body and used for trimming small joints or stopped rabbets.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CAP_IRON -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CAP_IRON">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CAP_IRON_LOCKING_SCREW -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CAP_IRON_LOCKING_SCREW">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#COMPANY -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#COMPANY">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#COMPASS_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#COMPASS_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE"/>
+        <skos:definition xml:lang="en">A compass plane is a specialized plane featuring a flexible steel sole adjusted by a large knurled nut, used for trimming gradual concave or convex curves.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#DEPHT_ADJUSTMENT_NUT -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#DEPHT_ADJUSTMENT_NUT">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#DEPHT_ADJUSTMENT_SCREW -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#DEPHT_ADJUSTMENT_SCREW">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG_ADJUSTING_SCREW -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG_ADJUSTING_SCREW">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG_LOCKING_SCREW -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG_LOCKING_SCREW">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#GENERAL-PURPOSE_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#GENERAL-PURPOSE_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HANDLE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HANDLE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HAND_TOOL -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HAND_TOOL"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#JAPANESE_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#JAPANESE_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE"/>
+        <skos:definition xml:lang="en">A plane consisting of a rectangular-section hardwood body [Material] that operates via a pull stroke and does not feature mechanical adjustment screws, as the blade is adjusted by tapping with a hammer.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#KNOB -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#KNOB">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LATERAL_ADJUSTMENT_LEVER -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LATERAL_ADJUSTMENT_LEVER">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER_CAP -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER_CAP">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER_CAP_SCREW -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#LEVER_CAP_SCREW">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BENCH_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BENCH_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BENCH_PLANE"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasPart"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FROG"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <skos:definition xml:lang="en">A bench plane featuring an all-metal body and an internal adjustable frog used for two-handed reduction of surfaces to finished dimensions.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BLOCK_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BLOCK_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BLOCK_PLANE"/>
+        <skos:definition xml:lang="en">A metal block plane is a block plane provided with an adjustable mouth and lateral movement controls, typically featuring a blade set at a 20-degree angle, used for precise skimming and trimming of wood end grain</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BULLNOSE_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BULLNOSE_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BULLNOSE_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_JACK_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_JACK_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BENCH_PLANE"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSquaringAndReducingThickness"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleLenght"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">350.0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">387.0</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <skos:definition xml:lang="en">A bench plane with a sole length between 350 mm and 387 mm used to plane wood square and flat.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_SCRUB_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_SCRUB_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SCRUB_PLAINE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_SHOULDER_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_SHOULDER_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SHOULDER_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_SMOOTHING_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_SMOOTHING_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BENCH_PLANE"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forFinalSurfaceSkimmingAndFinishing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleLenght"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">225.0</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <skos:definition xml:lang="en">A bench plane with a sole length up to 225 mm and a finely adjusted blade [Constitutive part] used to put a final planed finish on the work.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_TRY_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_TRY_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_BENCH_PLANE"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forMakingLongButtJoints"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasFunction"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forPlaningStraightEdges"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#hasSoleLenght"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">387.0</xsd:minExclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#float">600.0</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <skos:definition xml:lang="en">A bench plane featuring an extra-long sole (approximately 600mm) used for planing straight edges and making long butt joints.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_WOODEN_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#METAL_WOODEN_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ROUTER_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#MOUTH -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#MOUTH">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#MUSEUM -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#MUSEUM">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#HAND_TOOL"/>
+        <skos:definition xml:lang="en">A hand cutting tool used for the purpose of surfacing wood or forming joints.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLOW_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLOW_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE"/>
+        <skos:definition xml:lang="en">A plow plane is a specialized plane featuring an adjustable fence, a depth gauge, and interchangeable square-edged cutters held by a sliding clamp and adjusted via a knurled screw, used for cutting grooves and narrow rabbets.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_AND_FILISTER_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_AND_FILISTER_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE"/>
+        <skos:definition xml:lang="en">The rabbet and filister plane is a specialized plane provided with an adjustable guide fence and a depth stop used to cut rabbets to precise dimensions.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE"/>
+        <skos:definition xml:lang="en">A specialized plane featuring a blade that extends across the entire width of the sole used to cut rectangular-section recesses (rabbets) along the edge of wood.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ROUTER_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ROUTER_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE"/>
+        <skos:definition xml:lang="en">A specialized plane featuring screw-adjustable cutters, used for leveling the bottoms of dadoes and square-sided recesses.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SCRUB_PLAINE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SCRUB_PLAINE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SHOULDER_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SHOULDER_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE"/>
+        <skos:definition xml:lang="en">A shoulder plane is a specialized plane featuring a body with sides perfectly square to the sole and a blade set at a low angle, used primarily for trimming the square shoulders of large joints and shaving end grain.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SIDE-RABBET_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SIDE-RABBET_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#RABBET_PLANE"/>
+        <skos:definition xml:lang="en">A side-rabbet plane is a specialized plane featuring two opposing blades and detachable noses, used for shaving rabbetsor easing the sides of narrow grooves.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SOLE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SOLE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SPECIALIZED_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PLANE"/>
+        <skos:definition xml:lang="en">A plane designed for specific joinery tasks rather than general surface reduction.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#THROATH_ADJUSTMENT_LEVER -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#THROATH_ADJUSTMENT_LEVER">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#PART"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BENCH_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BENCH_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BENCH_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BLOCK_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BLOCK_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BLOCK_PLANE"/>
+        <skos:definition xml:lang="en">A wooden block plane is a block plane featuring a large depth-adjustment knob and an adjustable mouth, used for the traditional skimming and trimming of wood end grain.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BULLNOSE_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BULLNOSE_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#BULLNOSE_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_JACK_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_JACK_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BENCH_PLANE"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SMOOTHING_PLANE"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_TRY_PLANE"/>
+        <rdfs:label xml:lang="en">jack plane</rdfs:label>
+        <rdfs:label xml:lang="it">pialla da sgrosso</rdfs:label>
+        <rdfs:label xml:lang="fr">riflard</rdfs:label>
+        <rdfs:seeAlso xml:lang="en">https://en.wikipedia.org/wiki/Jack_plane</rdfs:seeAlso>
+        <skos:definition xml:lang="en">A bench plane featuring a medium-length sole (350–387mm) used for squaring wood and reducing it to thickness.</skos:definition>
+        <skos:definition xml:lang="en">A bench plane with a sole length between 350 mm and 387 mm used to plane wood square and flat.</skos:definition>
+        <foaf:depiction xml:lang="en">https://coimages.sciencemuseumgroup.org.uk/305/253/large_smg00066157.jpg</foaf:depiction>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_ROUTER_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_ROUTER_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ROUTER_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SCRUB_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SCRUB_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SCRUB_PLAINE"/>
+        <skos:definition xml:lang="en">A scrub plane is a bench plane characterized by a blade with a convex cutting edge and a wooden wedge used for the process of quickly roughing wood to a required thickness.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SHOULDER_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SHOULDER_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#SHOULDER_PLANE"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SMOOTHING_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SMOOTHING_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BENCH_PLANE"/>
+        <rdfs:label xml:lang="it">pialla da finitura</rdfs:label>
+        <rdfs:label xml:lang="fr">rabot de finition</rdfs:label>
+        <rdfs:label xml:lang="en">smoothing plane</rdfs:label>
+        <rdfs:seeAlso xml:lang="it">https://en.wikipedia.org/wiki/Smoothing_plane</rdfs:seeAlso>
+        <skos:definition xml:lang="en">A bench plane featuring a short sole (up to 225mm) used with a finely adjusted blade for final surface skimming and finishing.</skos:definition>
+        <foaf:depiction xml:lang="en">https://coimages.sciencemuseumgroup.org.uk/52/951/large_1927_1055__0001_.jpg</foaf:depiction>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_TRY_PLANE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_TRY_PLANE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_BENCH_PLANE"/>
+        <rdfs:label xml:lang="it">pialla da spianatura</rdfs:label>
+        <rdfs:label xml:lang="fr">rabot à recaler</rdfs:label>
+        <rdfs:label xml:lang="en">try plane</rdfs:label>
+        <rdfs:seeAlso xml:lang="it">https://en.wikipedia.org/wiki/Jointer_plane</rdfs:seeAlso>
+        <skos:altLabel xml:lang="en">jointer plane</skos:altLabel>
+        <skos:definition xml:lang="en">A bench plane featuring an extra-long sole (approximately 600mm) used for planing straight edges and making long butt joints.</skos:definition>
+        <foaf:depiction xml:lang="en">https://coimages.sciencemuseumgroup.org.uk/324/231/large_smg00182140.jpg</foaf:depiction>
+    </owl:Class>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Organization -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CoventGarden -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CoventGarden">
+        <rdf:type rdf:resource="http://purl.org/dc/terms/LOCATION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ScienceMuseum -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ScienceMuseum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#MUSEUM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forFinalSurfaceSkimmingAndFinishing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forFinalSurfaceSkimmingAndFinishing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forMakingLongButtJoints -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forMakingLongButtJoints">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forPlaningStraightEdges -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forPlaningStraightEdges">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSkimmingEndGrains -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSkimmingEndGrains">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSmoothingAndReducingSurfaces -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSmoothingAndReducingSurfaces">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSquaringAndReducingThickness -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#forSquaringAndReducingThickness">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#FUNCTION"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#jack_plane_1999-684 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#jack_plane_1999-684">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_JACK_PLANE"/>
+        <madeBy rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#Moseley_&amp;_Son"/>
+        <preservedIn rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#ScienceMuseum"/>
+        <producedIn rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#CoventGarden"/>
+        <dateOfManufacture>1863-1872</dateOfManufacture>
+        <hasHeight rdf:datatype="http://www.w3.org/2001/XMLSchema#float">180.0</hasHeight>
+        <hasSoleLenght rdf:datatype="http://www.w3.org/2001/XMLSchema#float">433.0</hasSoleLenght>
+        <hasSoleWidth rdf:datatype="http://www.w3.org/2001/XMLSchema#float">75.0</hasSoleWidth>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#smmothing_plane_1927-1055 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#smmothing_plane_1927-1055">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_SMOOTHING_PLANE"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#try_plane_1953-429 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#try_plane_1953-429">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#WOODEN_TRY_PLANE"/>
+        <dateOfManufacture rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1972</dateOfManufacture>
+        <hasHeight rdf:datatype="http://www.w3.org/2001/XMLSchema#float">33.0</hasHeight>
+        <hasSoleLenght rdf:datatype="http://www.w3.org/2001/XMLSchema#float">370.0</hasSoleLenght>
+        <hasSoleWidth rdf:datatype="http://www.w3.org/2001/XMLSchema#float">53.0</hasSoleWidth>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#Moseley_&amp;_Son -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#Moseley_&amp;_Son">
+        <rdf:type rdf:resource="http://www.semanticweb.org/silvia/ontologies/2026/4/untitled-ontology-96#COMPANY"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
